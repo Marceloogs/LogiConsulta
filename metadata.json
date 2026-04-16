@@ -1,0 +1,5 @@
+{
+  "name": "1 Consulta de Entrega Transportes",
+  "description": "Sistema para cadastro e consulta de informações de entrega para transportadoras, incluindo restrições de veículos e facilidade de acesso.",
+  "requestFramePermissions": []
+}
